@@ -1,1 +1,3 @@
-Welcome to the mdjs wiki!
+# Mdjs.wiki
+
+## [开发手册](Developer.md)
