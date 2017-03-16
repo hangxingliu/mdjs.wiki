@@ -1,10 +1,6 @@
 # Mdjs.wiki
 
-### [开发手册](Developer)
-
-其中包含了:
-
-1. 源码的简要分析
-2. 解析器功能分析
-3. 版本日志
-4. 开发参考资料
+- [版本日志](CHANGELOG.md)
+- [自定义渲染器](CUSTOM_RENDER.md)
+- [开发手册](DEVELOP_MANUAL.md)
+- [TODO事项](TODO.md)
